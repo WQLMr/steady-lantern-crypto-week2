@@ -1,5 +1,11 @@
 # Steady Lantern Crypto Week
 
+![make.fun](https://make.fun/badge/predicted-crypto-week-02.svg)
+![rank](https://make.fun/badge/predicted-crypto-week-02/WQLMr/steady-lantern-crypto-week2/rank.svg)
+![reward](https://make.fun/badge/predicted-crypto-week-02/WQLMr/steady-lantern-crypto-week2/reward.svg)
+
+Entry for [predicted-crypto-week-02](https://make.fun/bounty/predicted-crypto-week-02) on make.fun.
+
 A small-gross, volatility-scaled EMA trend bot for the make.fun
 `predicted-crypto-week-02` race on predicted.gg (paper markets, crypto only).
 
