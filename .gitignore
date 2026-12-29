@@ -1,0 +1,6 @@
+bot-state.json
+bot.log
+*.log
+agent.json
+.env
+node_modules/
